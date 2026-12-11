@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manual de Usuario - Jefatura Civil Parroquia Unión</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="todo_junto">
+
+        <!-- menu lateral con datos del sitio y enlaces a cada parte -->
+        <aside class="menu_lado">
+            <div class="datos_pagina">
+                <h2>Portal Web Informativo</h2>
+                <p><strong>Nombre:</strong> Jefatura Civil – Parroquia Unión</p>
+                <p><strong>Ubicación:</strong> Barquisimeto, Municipio Iribarren, Estado Lara</p>
+                <p><strong>Versión:</strong> 1.0</p>
+                <p><strong>Fecha:</strong> Diciembre de 2026</p>
+                <p><strong>Sitio público:</strong> <a href="https://yonaikerp265-commits.github.io/Jefatura-Civil-Parroquia-Uni-n/" target="_blank" rel="noopener noreferrer">Abrir sitio web</a></p>
+            </div>
+
+            <hr class="linea_separar">
+
+            <nav class="enlaces_menu">
+                <h3>Navegación del Manual</h3>
+                <ul>
+                    <li><a href="#sec_proposito">1. Propósito del Manual</a></li>
+                    <li><a href="#sec_secciones">2. Funcionamiento de Cada Sección</a></li>
+                    <li><a href="#sec_guia">3. Guía Breve: Noticias y Fotos</a></li>
+                    <li><a href="#sec_recomendaciones">4. Recomendaciones Rápidas</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- contenido principal en secciones -->
+        <main class="parte_derecha">
+
+            <div class="titulo_arriba">
+                <h1>Manual de Usuario</h1>
+                <p>Portal Web Informativo: Jefatura Civil – Parroquia Unión · Barquisimeto, Municipio Iribarren, Estado Lara</p>
+            </div>
+
+            <!-- 1. proposito del manual -->
+            <section id="sec_proposito" class="cajita">
+                <h2>1. Propósito del Manual</h2>
+                <p>Este manual está dirigido a los ciudadanos, visitantes y al equipo encargado de administrar la información de la Jefatura Civil de la Parroquia Unión. Explica cómo navegar por cada sección del sitio web y ofrece una guía práctica para actualizar de forma continua las noticias y las fotografías de la página de inicio (<code>index.html</code>), que constituyen el contenido dinámico principal del portal.</p>
+                <p><strong>Enlace público del sitio:</strong> <a href="https://yonaikerp265-commits.github.io/Jefatura-Civil-Parroquia-Uni-n/" target="_blank" rel="noopener noreferrer">https://yonaikerp265-commits.github.io/Jefatura-Civil-Parroquia-Uni-n/</a></p>
+            </section>
+
+            <!-- 2. funcionamiento de cada seccion -->
+            <section id="sec_secciones" class="cajita">
+                <h2>2. Funcionamiento de Cada Sección del Sitio Web</h2>
+                <p>El sitio web cuenta con un encabezado institucional de cuatro franjas (franja verde superior, cintillos institucionales, barra de navegación roja y subbarra con fecha automática y accesos sociales), un área central de contenido y un pie de página con datos de contacto.</p>
+
+                <div class="sub_bloque">
+                    <h3>2.1. Inicio (<code>index.html</code>)</h3>
+                    <p>Es la pantalla principal de bienvenida y difusión comunitaria:</p>
+                    <ul>
+                        <li><strong>Portada (Hero):</strong> Muestra el título Jefatura Civil Parroquia Unión, un mensaje de atención ciudadana y dos botones: <strong>"Qué ofrecemos"</strong> (lleva a <code>servicios.html</code>) y <strong>"Saber más"</strong> (lleva a <code>nosotros.html</code>).</li>
+                        <li><strong>Carrusel de Noticias Destacadas (<code>#carruselNoticias</code>):</strong> Presenta tres diapositivas rotativas con fotografía, etiqueta de categoría (Jornada Especial, Comunidad, Aviso Oficial), titular y breve resumen. El usuario puede esperar su avance automático o deslizarlo usando las flechas laterales o los indicadores inferiores.</li>
+                        <li><strong>Cuadrícula de Noticias Recientes:</strong> Muestra tarjetas informativas organizadas en columnas con imagen superior, fecha, título, resumen y botón <strong>"Ver noticia"</strong> que enlaza a la publicación oficial correspondiente en Instagram.</li>
+                    </ul>
+                </div>
+
+                <div class="sub_bloque">
+                    <h3>2.2. Servicios (<code>servicios.html</code>)</h3>
+                    <p>Está pensada para que los vecinos consulten los trámites y gestiones disponibles en la Jefatura Civil (como constancias, fe de vida, permisos o solvencias) y conozcan los recaudos necesarios antes de acudir presencialmente.</p>
+                </div>
+
+                <div class="sub_bloque">
+                    <h3>2.3. Nosotros (<code>nosotros.html</code>)</h3>
+                    <p>Presenta la información institucional de la Jefatura Civil de la Parroquia Unión, su labor de atención y articulación comunitaria en el sector y su marco de servicio público.</p>
+                </div>
+
+                <div class="sub_bloque">
+                    <h3>2.4. Contacto (<code>contactos.html</code>)</h3>
+                    <p>Reúne los canales de comunicación y ubicación de la sede:</p>
+                    <ul>
+                        <li><strong>Información de Atención:</strong> Muestra la dirección en Barrio Unión (Municipio Iribarren), horarios de atención, teléfonos y canales de referencia.</li>
+                        <li><strong>Acceso Directo a WhatsApp e Instagram:</strong> Cuenta con botones de acceso rápido para abrir una conversación directa por WhatsApp o visitar la cuenta oficial <code>@jefaturacivildeunion</code> en Instagram.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- 3. guia breve -->
+            <section id="sec_guia" class="cajita">
+                <h2>3. Guía Breve: Cómo Actualizar Noticias y Fotos en <code>index.html</code></h2>
+                <p>Para mantener el portal al día sin tocar el diseño ni la estructura general, lo único que requiere actualización periódica en <code>index.html</code> son:</p>
+                <ul>
+                    <li>Las imágenes guardadas dentro de la carpeta <code>fotos/</code>.</li>
+                    <li>Los bloques de noticias (el carrusel y las tres tarjetas de noticias recientes) dentro de <code>index.html</code>.</li>
+                </ul>
+
+                <div class="sub_bloque">
+                    <h3>3.1. Subir o reemplazar fotos en la carpeta <code>fotos/</code></h3>
+                    <ol>
+                        <li>Prepara la imagen en formato <code>.jpg</code>, <code>.jpeg</code> o <code>.png</code> con un nombre corto, en minúsculas y sin espacios ni caracteres especiales (por ejemplo: <code>jornada-agua.jpg</code> o <code>noticia-4.png</code>).</li>
+                        <li>Entra al repositorio en GitHub &rarr; abre la carpeta <code>fotos</code> &rarr; haz clic en <strong>Add file</strong> &rarr; <strong>Upload files</strong>.</li>
+                        <li>Arrastra la nueva imagen y haz clic en <strong>Commit changes</strong>.</li>
+                        <li>En el código de <code>index.html</code>, asegúrate de que el atributo <code>src</code> apunte exactamente a la ruta y nombre del archivo, por ejemplo:</li>
+                    </ol>
+                    <pre><code>&lt;img src="fotos/jornada-agua.jpg" class="d-block w-100" alt="Jornada de atención hídrica"&gt;</code></pre>
+                </div>
+
+                <div class="sub_bloque">
+                    <h3>3.2. Editar o publicar una Noticia en la Cuadrícula (<code>index.html</code>)</h3>
+                    <p>Busca en <code>index.html</code> la sección <code>&lt;!-- Cuadrícula de Noticias Recientes --&gt;</code>. Cada noticia está encerrada dentro de un bloque <code>&lt;div class="col-md-4"&gt;...&lt;/div&gt;</code> como este:</p>
+                    <pre><code>&lt;div class="col-md-4"&gt;
+  &lt;article class="card h-100 shadow-sm border-0 noticia-card"&gt;
+    &lt;img src="fotos/no2.png" class="card-img-top" alt="Jornada de atención ciudadana"&gt;
+    &lt;div class="card-body d-flex flex-column"&gt;
+      &lt;!-- 1. FECHA DE LA NOTICIA --&gt;
+      &lt;small class="text-muted mb-1"&gt;06 de diciembre de 2026&lt;/small&gt;
+      &lt;!-- 2. TÍTULO DE LA NOTICIA --&gt;
+      &lt;h3 class="h5 fw-bold"&gt;Jornada de atención integral en Barrio Unión&lt;/h3&gt;
+      &lt;!-- 3. DESCRIPCIÓN BREVE --&gt;
+      &lt;p class="card-text text-muted small flex-grow-1"&gt;
+        Se realizó despliegue de atención ciudadana y orientación sobre trámites en la parroquia.
+      &lt;/p&gt;
+      &lt;!-- 4. ENLACE A LA PUBLICACIÓN ORIGINAL --&gt;
+      &lt;a href="https://www.instagram.com/jefaturacivildeunion/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline-danger mt-2 align-self-start"&gt;Ver noticia&lt;/a&gt;
+    &lt;/div&gt;
+  &lt;/article&gt;
+&lt;/div&gt;</code></pre>
+                    <p><strong>Para actualizar una tarjeta existente:</strong></p>
+                    <ul>
+                        <li>Cambia el nombre de la imagen en <code>src="fotos/..."</code> y actualiza el texto en <code>alt="..."</code>.</li>
+                        <li>Edita la fecha dentro de <code>&lt;small&gt;...&lt;/small&gt;</code>.</li>
+                        <li>Escribe el nuevo título dentro de <code>&lt;h3 class="h5 fw-bold"&gt;...&lt;/h3&gt;</code>.</li>
+                        <li>Actualiza el resumen dentro de <code>&lt;p class="card-text ..."&gt;...&lt;/p&gt;</code>.</li>
+                        <li>Reemplaza la URL en <code>href="..."</code> por el enlace de la nueva publicación.</li>
+                    </ul>
+                </div>
+
+                <div class="sub_bloque">
+                    <h3>3.3. Editar una diapositiva del Carrusel (<code>index.html</code>)</h3>
+                    <p>Busca <code>&lt;!-- Carrusel de Noticias Destacadas --&gt;</code> y ubica cada <code>&lt;div class="carousel-item"&gt;...&lt;/div&gt;</code> (mantén siempre <code>active</code> solo en la primera diapositiva):</p>
+                    <pre><code>&lt;div class="carousel-item"&gt;
+  &lt;img src="fotos/pp1.jpeg" class="d-block w-100" alt="Jornada especial"&gt;
+  &lt;div class="carousel-caption d-block bg-dark bg-opacity-75 rounded-3 p-3"&gt;
+    &lt;span class="badge bg-danger mb-1"&gt;Jornada Especial&lt;/span&gt;
+    &lt;h5 class="fw-bold mb-1"&gt;Título de la noticia destacada&lt;/h5&gt;
+    &lt;p class="small mb-0"&gt;Resumen corto del operativo o aviso oficial.&lt;/p&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+                    <p>Solo necesitas modificar la ruta de <code>src="fotos/..."</code>, el texto de la etiqueta <code>&lt;span class="badge ..."&gt;</code>, el titular <code>&lt;h5&gt;</code> y el resumen <code>&lt;p&gt;</code>.</p>
+                </div>
+
+                <div class="sub_bloque">
+                    <h3>3.4. Guardar cambios y verificar en la web</h3>
+                    <ol>
+                        <li>En GitHub, abre <code>index.html</code>, haz clic en el ícono del lápiz (<strong>Edit this file</strong>), realiza los cambios y pulsa <strong>Commit changes</strong>.</li>
+                        <li>Espera entre <strong>1 y 3 minutos</strong> para que GitHub Pages compile y publique la actualización.</li>
+                        <li>Abre la URL del sitio web en el navegador (y recarga con <code>Ctrl + F5</code> o en ventana de incógnito) para confirmar que la nueva foto y el texto aparezcan correctamente.</li>
+                    </ol>
+                </div>
+            </section>
+
+            <!-- 4. recomendaciones rapidas -->
+            <section id="sec_recomendaciones" class="cajita">
+                <h2>4. Recomendaciones Rápidas para el Mantenimiento</h2>
+                <ul>
+                    <li><strong>Respetar mayúsculas y minúsculas:</strong> En GitHub Pages, <code>fotos/Foto1.JPG</code> y <code>fotos/foto1.jpg</code> se tratan como archivos distintos. Escribe el nombre tal cual quedó subido en <code>fotos/</code>.</li>
+                    <li><strong>Mantener textos breves:</strong> En las tarjetas y en el carrusel conviene usar resúmenes de 2 a 4 líneas para que todas las columnas mantengan un alto visual equilibrado.</li>
+                    <li><strong>No borrar elementos estructurales:</strong> Evita eliminar etiquetas como <code>&lt;article&gt;</code>, <code>&lt;div class="card-body"&gt;</code> o las clases de Bootstrap (<code>card</code>, <code>carousel-item</code>, <code>col-md-4</code>) para no romper la disposición en pantallas de celular y computadora.</li>
+                </ul>
+            </section>
+
+        </main>
+
+    </div>
+
+</body>
+</html>
