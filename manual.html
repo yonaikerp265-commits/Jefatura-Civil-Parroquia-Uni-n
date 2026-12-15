@@ -5,6 +5,30 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Manual de Usuario - Jefatura Civil Parroquia Unión</title>
     <link rel="stylesheet" href="css/manual.css">
+    <style>
+        /* Estilos de respaldo para las capturas dentro del manual (puedes moverlos a css/manual.css) */
+        .img_manual_box {
+            margin: 14px 0 18px;
+            text-align: center;
+        }
+        .img_manual {
+            display: block;
+            max-width: 100%;
+            width: auto;
+            max-height: 360px;
+            margin: 0 auto;
+            border-radius: 10px;
+            border: 1px solid #d8dee4;
+            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+        }
+        .pie_foto {
+            display: block;
+            margin-top: 6px;
+            font-size: 0.85rem;
+            color: #57606a;
+            font-style: italic;
+        }
+    </style>
 </head>
 <body>
 
@@ -53,21 +77,36 @@
             <!-- 2. funcionamiento de cada seccion -->
             <section id="sec_secciones" class="cajita">
                 <h2>2. Funcionamiento de Cada Sección del Sitio Web</h2>
-                <p>El sitio web cuenta con un encabezado institucional de cuatro franjas (franja verde superior, cintillos institucionales, barra de navegación roja y subbarra con fecha automática y accesos sociales), un área central de contenido y un pie de página con datos de contacto.</p>
+                <p>El sitio web cuenta con un encabezado institucional con cintillos oficiales, barra de navegación vinotinto (con menú desplegable en pantallas móviles), acceso rápido a WhatsApp e Instagram, un área central de contenido y un pie de página con datos de contacto.</p>
+
+                <div class="img_manual_box">
+                    <img src="fotos/captura-navegacion.jpg" alt="Encabezado institucional y menú de navegación en vista móvil" class="img_manual">
+                    <span class="pie_foto">Vista superior del portal con cintillos institucionales, menú de secciones (Inicio, Servicios, Nosotros, Contacto, Manual) y botón flotante de WhatsApp.</span>
+                </div>
 
                 <div class="sub_bloque">
                     <h3>2.1. Inicio (<code>index.html</code>)</h3>
                     <p>Es la pantalla principal de bienvenida y difusión comunitaria:</p>
                     <ul>
-                        <li><strong>Portada (Hero):</strong> Muestra el título Jefatura Civil Parroquia Unión, un mensaje de atención ciudadana y dos botones: <strong>"Qué ofrecemos"</strong> (lleva a <code>servicios.html</code>) y <strong>"Saber más"</strong> (lleva a <code>nosotros.html</code>).</li>
-                        <li><strong>Carrusel de Noticias Destacadas (<code>#carruselNoticias</code>):</strong> Presenta tres diapositivas rotativas con fotografía, etiqueta de categoría (Jornada Especial, Comunidad, Aviso Oficial), titular y breve resumen. El usuario puede esperar su avance automático o deslizarlo usando las flechas laterales o los indicadores inferiores.</li>
-                        <li><strong>Cuadrícula de Noticias Recientes:</strong> Muestra tarjetas informativas organizadas en columnas con imagen superior, fecha, título, resumen y botón <strong>"Ver noticia"</strong> que enlaza a la publicación oficial correspondiente en Instagram.</li>
+                        <li><strong>Portada (Hero):</strong> Muestra el título <em>Jefatura Civil Parroquia Unión</em>, un mensaje de atención ciudadana y dos botones: <strong>"Qué ofrecemos"</strong> (lleva a <code>servicios.html</code>) y <strong>"Saber más"</strong> (lleva a <code>nosotros.html</code>).</li>
+                        <li><strong>Sección de Noticias y Jornadas Comunitarias:</strong> Presenta el bloque introductorio de actividad reciente, operativos y avisos de la parroquia, acompañado del carrusel de noticias destacadas y las tarjetas informativas.</li>
                     </ul>
+
+                    <div class="img_manual_box">
+                        <img src="fotos/captura-inicio.jpg" alt="Portada principal de Jefatura Civil Parroquia Unión y sección de noticias" class="img_manual">
+                        <span class="pie_foto">Portada principal con los botones "Qué ofrecemos" y "Saber más", seguida del encabezado de "Noticias y Jornadas Comunitarias".</span>
+                    </div>
                 </div>
 
                 <div class="sub_bloque">
                     <h3>2.2. Servicios (<code>servicios.html</code>)</h3>
-                    <p>Está pensada para que los vecinos consulten los trámites y gestiones disponibles en la Jefatura Civil (como constancias, fe de vida, permisos o solvencias) y conozcan los recaudos necesarios antes de acudir presencialmente.</p>
+                    <p>Está pensada para que los vecinos consulten los trámites y gestiones disponibles en la Jefatura Civil (como requisitos de fe de vida, fe de vida para menores de edad, constancias, permisos o trámites especiales) y conozcan notas o recaudos importantes antes de acudir presencialmente.</p>
+                    <p>Cada trámite se muestra en una tarjeta numerada con su título, notas aclaratorias (por ejemplo, unidades tributarias aplicables o condiciones para gestiones por terceros/traslados) y el botón <strong>"Ver detalles"</strong> para consultar la información completa.</p>
+
+                    <div class="img_manual_box">
+                        <img src="fotos/captura-servicios.jpg" alt="Tarjetas de requisitos de fe de vida en la sección de Servicios" class="img_manual">
+                        <span class="pie_foto">Ejemplo de tarjetas de trámites en Servicios (Requisitos de Fe de Vida y Fe de Vida - Menores de Edad) con notas y botón "Ver detalles".</span>
+                    </div>
                 </div>
 
                 <div class="sub_bloque">
@@ -91,7 +130,7 @@
                 <p>Para mantener el portal al día sin tocar el diseño ni la estructura general, lo único que requiere actualización periódica en <code>index.html</code> son:</p>
                 <ul>
                     <li>Las imágenes guardadas dentro de la carpeta <code>fotos/</code>.</li>
-                    <li>Los bloques de noticias (el carrusel y las tres tarjetas de noticias recientes) dentro de <code>index.html</code>.</li>
+                    <li>Los bloques de noticias (el carrusel y las tarjetas de noticias recientes) dentro de <code>index.html</code>.</li>
                 </ul>
 
                 <div class="sub_bloque">
@@ -134,6 +173,48 @@
                         <li>Reemplaza la URL en <code>href="..."</code> por el enlace de la nueva publicación.</li>
                     </ul>
                 </div>
+
+                <div class="sub_bloque">
+                    <h3>3.3. Editar una diapositiva del Carrusel (<code>index.html</code>)</h3>
+                    <p>Busca <code>&lt;!-- Carrusel de Noticias Destacadas --&gt;</code> y ubica cada <code>&lt;div class="carousel-item"&gt;...&lt;/div&gt;</code> (mantén siempre <code>active</code> solo en la primera diapositiva):</p>
+                    <pre><code>&lt;div class="carousel-item"&gt;
+  &lt;img src="fotos/pp1.jpeg" class="d-block w-100" alt="Jornada especial"&gt;
+  &lt;div class="carousel-caption d-block bg-dark bg-opacity-75 rounded-3 p-3"&gt;
+    &lt;span class="badge bg-danger mb-1"&gt;Jornada Especial&lt;/span&gt;
+    &lt;h5 class="fw-bold mb-1"&gt;Título de la noticia destacada&lt;/h5&gt;
+    &lt;p class="small mb-0"&gt;Resumen corto del operativo o aviso oficial.&lt;/p&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+                    <p>Solo necesitas modificar la ruta de <code>src="fotos/..."</code>, el texto de la etiqueta <code>&lt;span class="badge ..."&gt;</code>, el titular <code>&lt;h5&gt;</code> y el resumen <code>&lt;p&gt;</code>.</p>
+                </div>
+
+                <div class="sub_bloque">
+                    <h3>3.4. Guardar cambios y verificar en la web</h3>
+                    <ol>
+                        <li>En GitHub, abre <code>index.html</code>, haz clic en el ícono del lápiz (<strong>Edit this file</strong>), realiza los cambios y pulsa <strong>Commit changes</strong>.</li>
+                        <li>Espera entre <strong>1 y 3 minutos</strong> para que GitHub Pages compile y publique la actualización.</li>
+                        <li>Abre la URL del sitio web en el navegador (y recarga con <code>Ctrl + F5</code> o en ventana de incógnito) para confirmar que la nueva foto y el texto aparezcan correctamente.</li>
+                    </ol>
+                </div>
+            </section>
+
+            <!-- 4. recomendaciones rapidas -->
+            <section id="sec_recomendaciones" class="cajita">
+                <h2>4. Recomendaciones Rápidas para el Mantenimiento</h2>
+                <ul>
+                    <li><strong>Respetar mayúsculas y minúsculas:</strong> En GitHub Pages, <code>fotos/Foto1.JPG</code> y <code>fotos/foto1.jpg</code> se tratan como archivos distintos. Escribe el nombre tal cual quedó subido en <code>fotos/</code>.</li>
+                    <li><strong>Mantener textos breves:</strong> En las tarjetas y en el carrusel conviene usar resúmenes de 2 a 4 líneas para que todas las columnas mantengan un alto visual equilibrado.</li>
+                    <li><strong>No borrar elementos estructurales:</strong> Evita eliminar etiquetas como <code>&lt;article&gt;</code>, <code>&lt;div class="card-body"&gt;</code> o las clases de Bootstrap (<code>card</code>, <code>carousel-item</code>, <code>col-md-4</code>) para no romper la disposición en pantallas de celular y computadora.</li>
+                </ul>
+            </section>
+
+        </main>
+
+    </div>
+
+</body>
+</html>
+
 
                 <div class="sub_bloque">
                     <h3>3.3. Editar una diapositiva del Carrusel (<code>index.html</code>)</h3>
